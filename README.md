@@ -6,3 +6,6 @@ This Simple Weather App has the following.
 4. The text input can accept any city for the weather to be fetched.
 5. Hitting Search button will dispaly weather detail for that city.
 6. Add your own API-key for OpenWeather in WeatherService of WeatherApp and run both front end and back end.
+7. Without login users can't access dashboard endpoint.
+ 
+ 
